@@ -1,0 +1,862 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1930">
+
+<title>HARVAELON | Banyaga Abdul-Hakim</title>
+
+<meta name="description" content="HARVAELON is the personal brand of Banyaga Abdul-Hakim, an aspiring computational neuroscientist passionate about psychology, programming, technology and entrepreneurship.">
+
+<style>
+:root {
+  --navy: #0b1930;
+  --navy-light: #142b49;
+  --gold: #d4b16a;
+  --white: #ffffff;
+  --muted: #aab5c5;
+  --light: #f5f4f0;
+  --text: #26364b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(11,25,48,0.98);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+  color: white;
+  font-size: 14px;
+}
+
+nav a {
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu {
+  display: none;
+  border: none;
+  background: none;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  background: var(--navy);
+  color: white;
+  padding: 85px 8%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.12;
+  margin: 22px 0;
+}
+
+h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border: 1px solid var(--gold);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn.gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* PORTRAIT PLACEHOLDER */
+
+.portrait {
+  height: 440px;
+  max-width: 370px;
+  width: 100%;
+  margin: auto;
+  border: 1px solid var(--gold);
+  padding: 12px;
+}
+
+.portrait-inner {
+  height: 100%;
+  background: linear-gradient(145deg,#304b6b,#101d30);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  text-align: center;
+}
+
+.initials {
+  font-size: 90px;
+  font-weight: 800;
+}
+
+.portrait-inner small {
+  color: #d5dce6;
+  letter-spacing: 2px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 90px 8%;
+}
+
+.section-label {
+  color: #ad8744;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(30px,4vw,44px);
+  margin: 12px 0 25px;
+  line-height: 1.2;
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--light);
+}
+
+.about-content {
+  max-width: 850px;
+  color: #596575;
+  font-size: 16px;
+}
+
+/* INTEREST CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  padding: 30px;
+  background: white;
+  border: 1px solid #e7e2d7;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(11,25,48,0.08);
+}
+
+.card .number {
+  color: #b58f4c;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.card h3 {
+  margin: 12px 0;
+  color: var(--navy);
+}
+
+.card p {
+  font-size: 14px;
+  color: #687383;
+}
+
+/* VISION */
+
+.vision {
+  background: var(--navy);
+  color: white;
+}
+
+.vision p {
+  color: var(--muted);
+  max-width: 750px;
+  font-size: 16px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--light);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: start;
+}
+
+form {
+  display: grid;
+  gap: 16px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #d8d8d8;
+  background: white;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--gold);
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+form button {
+  background: var(--gold);
+  color: var(--navy);
+  border: none;
+  padding: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+  background: #071326;
+  color: #c5ccd5;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 90;
+  width: 58px;
+  height: 58px;
+  background: #25d366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+
+  header {
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: var(--navy);
+    padding: 25px;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 7%;
+    gap: 40px;
+  }
+
+  .portrait {
+    height: 350px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+
+  .cards,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+  <a href="#home" class="logo">HARVAELON</a>
+
+  <button class="menu"
+  onclick="toggleMenu()"
+  aria-label="Toggle navigation">
+    ☰
+  </button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#interests">Interests</a>
+    <a href="#vision">My Vision</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+  <div>
+
+    <div class="eyebrow">
+      WELCOME TO HARVAELON
+    </div>
+
+    <h1>
+      Exploring the Mind.<br>
+      <span>Shaping the Future.</span>
+    </h1>
+
+    <p>
+      I am Banyaga Abdul-Hakim, an aspiring
+      computational neuroscientist with a passion
+      for understanding the human mind, technology,
+      programming and entrepreneurship.
+    </p>
+
+    <div class="actions">
+
+      <a href="#about" class="btn gold">
+        DISCOVER MY STORY
+      </a>
+
+      <a href="#contact" class="btn">
+        GET IN TOUCH
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="portrait">
+
+    <div class="portrait-inner">
+
+      <div class="initials">BAH</div>
+
+      <small>BANYAGA ABDUL-HAKIM</small>
+
+      <small style="margin-top:10px">
+        PROFESSIONAL PHOTO PLACEHOLDER
+      </small>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT ME -->
+
+<section class="about" id="about">
+
+  <div class="section-label">
+    GET TO KNOW ME
+  </div>
+
+  <h2>
+    A Curious Mind. An Ambitious Vision.
+  </h2>
+
+  <div class="about-content">
+
+    <p>
+      My name is Banyaga Abdul-Hakim, the person
+      behind HARVAELON. I am an aspiring computational
+      neuroscientist driven by curiosity, creativity
+      and a passion for understanding the world.
+    </p>
+
+    <br>
+
+    <p>
+      I have a particular interest in computational
+      neuroscience and psychology. I enjoy exploring
+      how the human brain works, how people think
+      and behave, and how computational approaches
+      can help us understand complex questions.
+    </p>
+
+    <br>
+
+    <p>
+      Beyond neuroscience, I enjoy coding and
+      programming, discovering new technologies
+      and watching series. I find inspiration in
+      learning new things and exploring different
+      perspectives.
+    </p>
+
+    <br>
+
+    <p>
+      My long-term ambition is to establish my own
+      company, develop meaningful ideas and create
+      something valuable through innovation.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+  <div class="section-label">
+    WHAT DRIVES MY CURIOSITY
+  </div>
+
+  <h2>My Interests & Passions</h2>
+
+  <div class="cards">
+
+    <article class="card">
+
+      <div class="number">01</div>
+
+      <h3>Computational Neuroscience</h3>
+
+      <p>
+        Exploring the intersection of neuroscience,
+        computation and the science of the human mind.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="number">02</div>
+
+      <h3>Coding & Programming</h3>
+
+      <p>
+        Learning through code, developing technical
+        skills and exploring creative solutions
+        to problems.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="number">03</div>
+
+      <h3>Psychology</h3>
+
+      <p>
+        Understanding human thought, behaviour,
+        personality and the fascinating workings
+        of the mind.
+      </p>
+
+    </article>
+
+  </div>
+
+  <div class="cards">
+
+    <article class="card">
+
+      <div class="number">04</div>
+
+      <h3>Entrepreneurship</h3>
+
+      <p>
+        Exploring ideas, opportunities and the
+        journey towards building a company.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="number">05</div>
+
+      <h3>Films & Series</h3>
+
+      <p>
+        Enjoying stories, creative worlds and
+        different perspectives through television
+        and film.
+      </p>
+
+    </article>
+
+    <article class="card">
+
+      <div class="number">06</div>
+
+      <h3>Continuous Learning</h3>
+
+      <p>
+        Discovering new subjects, developing skills
+        and remaining curious about the world.
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- VISION -->
+
+<section class="vision" id="vision">
+
+  <div class="section-label">
+    LOOKING AHEAD
+  </div>
+
+  <h2>My Vision for the Future</h2>
+
+  <p>
+    I believe curiosity is the beginning of innovation.
+    My ambition is to continue learning, explore the
+    relationship between technology and the human mind,
+    develop meaningful ideas and eventually establish
+    a company that creates value.
+
+    <br><br>
+
+    HARVAELON represents my personal journey,
+    interests, ambitions and the possibilities
+    I hope to explore along the way.
+  </p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="contact-grid">
+
+    <div>
+
+      <div class="section-label">
+        LET'S CONNECT
+      </div>
+
+      <h2>Have an Idea? Let's Talk.</h2>
+
+      <p>
+        I am open to conversations, new connections,
+        learning opportunities and meaningful
+        collaborations.
+      </p>
+
+      <br>
+
+      <a class="btn gold"
+      href="https://wa.me/"
+      id="whatsappLink"
+      target="_blank"
+      rel="noopener noreferrer">
+        CHAT ON WHATSAPP
+      </a>
+
+    </div>
+
+    <form id="contactForm">
+
+      <input
+      type="text"
+      id="name"
+      placeholder="Your name"
+      required>
+
+      <input
+      type="email"
+      id="email"
+      placeholder="Your email"
+      required>
+
+      <input
+      type="text"
+      id="subject"
+      placeholder="Subject">
+
+      <textarea
+      id="message"
+      placeholder="Write your message..."
+      required></textarea>
+
+      <button type="submit">
+        SEND MESSAGE
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>
+    © <span id="year"></span>
+    HARVAELON. All rights reserved.
+  </p>
+
+  <p>
+    BANYAGA ABDUL-HAKIM
+  </p>
+
+  <p>
+    Curiosity. Innovation. Possibility.
+  </p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+href="https://wa.me/"
+class="whatsapp"
+id="floatingWhatsapp"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Chat on WhatsApp">
+  ☎
+</a>
+
+<script>
+
+/* CONFIGURATION */
+
+const CONFIG = {
+  whatsappNumber: "",
+  emailAddress: ""
+};
+
+/* NAVIGATION */
+
+function toggleMenu() {
+
+  document
+  .getElementById("nav")
+  .classList.toggle("open");
+
+}
+
+document.querySelectorAll("nav a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    document
+    .getElementById("nav")
+    .classList.remove("open");
+
+  });
+
+});
+
+/* WHATSAPP */
+
+function setupWhatsApp() {
+
+  if (!CONFIG.whatsappNumber) return;
+
+  const link =
+  "https://wa.me/" + CONFIG.whatsappNumber;
+
+  document.getElementById("whatsappLink").href = link;
+
+  document.getElementById("floatingWhatsapp").href = link;
+
+}
+
+setupWhatsApp();
+
+/* CONTACT FORM */
+
+document
+.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  if (!CONFIG.emailAddress) {
+
+    alert("Contact email has not been configured yet.");
+
+    return;
+
+  }
+
+  const name =
+  document.getElementById("name").value;
+
+  const email =
+  document.getElementById("email").value;
+
+  const subject =
+  document.getElementById("subject").value;
+
+  const message =
+  document.getElementById("message").value;
+
+  const body = encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\n\nMessage:\n" + message
+  );
+
+  const mailto =
+  "mailto:" + CONFIG.emailAddress +
+  "?subject=" + encodeURIComponent(subject) +
+  "&body=" + body;
+
+  window.location.href = mailto;
+
+});
+
+/* COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
