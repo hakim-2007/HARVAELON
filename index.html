@@ -2,862 +2,849 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="4eXl02SVv06a81yyg2CDFiyKJMEL5c3eK-Xe6dZMLxE" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1930">
+<title>Banyaga Abdul-Hakim | HARVAELON</title>
+<meta name="description" content="Banyaga Abdul-Hakim, aspiring computational neuroscientist and creator of HARVAELON.">
+<meta name="author" content="Banyaga Abdul-Hakim">
+<meta name="theme-color" content="#0a172b">
 
-<title>HARVAELON | Banyaga Abdul-Hakim</title>
-
-<meta name="description" content="HARVAELON is the personal brand of Banyaga Abdul-Hakim, an aspiring computational neuroscientist passionate about psychology, programming, technology and entrepreneurship.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --navy: #0b1930;
-  --navy-light: #142b49;
-  --gold: #d4b16a;
-  --white: #ffffff;
-  --muted: #aab5c5;
-  --light: #f5f4f0;
-  --text: #26364b;
+--navy:#0a172b;
+--gold:#c9a45c;
+--lightgold:#e6cb91;
+--cream:#f7f5ef;
+--white:#fff;
+--dark:#17253a;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
 }
 
 body {
-  font-family: 'Segoe UI', Arial, sans-serif;
-  color: var(--text);
-  line-height: 1.7;
+font-family:'DM Sans',sans-serif;
+background:var(--cream);
+color:var(--dark);
+line-height:1.7;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+text-decoration:none;
+color:inherit;
 }
+
+.container {
+width:min(1160px,90%);
+margin:auto;
+}
+
+.section {
+padding:90px 0;
+}
+
+.label {
+color:#a77e36;
+font-size:.76rem;
+font-weight:700;
+letter-spacing:3px;
+text-transform:uppercase;
+margin-bottom:14px;
+}
+
+.heading {
+font-family:'Playfair Display',serif;
+font-size:clamp(2rem,5vw,3.5rem);
+line-height:1.2;
+margin-bottom:22px;
+}
+
+.gold {color:var(--gold)}
 
 /* NAVIGATION */
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(11,25,48,0.98);
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+position:sticky;
+top:0;
+z-index:1000;
+background:var(--navy);
+border-bottom:1px solid rgba(201,164,92,.3);
+}
+
+.navbar {
+min-height:75px;
+display:flex;
+align-items:center;
+justify-content:space-between;
 }
 
 .logo {
-  color: var(--gold);
-  font-size: 25px;
-  font-weight: 800;
-  letter-spacing: 3px;
+font-family:'Playfair Display',serif;
+font-size:1.7rem;
+font-weight:800;
+letter-spacing:3px;
+color:var(--lightgold);
 }
 
-nav {
-  display: flex;
-  gap: 28px;
-  color: white;
-  font-size: 14px;
+.nav-links {
+display:flex;
+align-items:center;
+gap:25px;
+list-style:none;
 }
 
-nav a {
-  transition: 0.3s;
+.nav-links a {
+color:white;
+font-size:.88rem;
 }
 
-nav a:hover {
-  color: var(--gold);
+.nav-links a:hover {color:var(--lightgold)}
+
+.menu-toggle {
+display:none;
+background:none;
+border:none;
+color:white;
+font-size:1.8rem;
+cursor:pointer;
 }
 
-.menu {
-  display: none;
-  border: none;
-  background: none;
-  color: white;
-  font-size: 27px;
-  cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-  min-height: 680px;
-  background: var(--navy);
-  color: white;
-  padding: 85px 8%;
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  align-items: center;
-  gap: 60px;
-}
-
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 12px;
-  font-weight: 600;
-}
-
-h1 {
-  font-size: clamp(42px, 6vw, 72px);
-  line-height: 1.12;
-  margin: 22px 0;
-}
-
-h1 span {
-  color: var(--gold);
-}
-
-.hero p {
-  color: var(--muted);
-  max-width: 540px;
-  margin-bottom: 30px;
-}
-
-.actions {
-  display: flex;
-  gap: 15px;
-  flex-wrap: wrap;
-}
+/* BUTTONS */
 
 .btn {
-  display: inline-block;
-  padding: 13px 24px;
-  border: 1px solid var(--gold);
-  color: white;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  cursor: pointer;
-  transition: 0.3s;
+display:inline-block;
+padding:13px 24px;
+border:1px solid var(--gold);
+border-radius:4px;
+font-weight:700;
+transition:.3s;
 }
 
-.btn.gold {
-  background: var(--gold);
-  color: var(--navy);
+.btn-gold {
+background:var(--gold);
+color:var(--navy);
+}
+
+.btn-outline {
+color:white;
 }
 
 .btn:hover {
-  transform: translateY(-3px);
-  opacity: 0.9;
+transform:translateY(-3px);
+background:var(--lightgold);
+color:var(--navy);
 }
 
-/* PORTRAIT PLACEHOLDER */
+/* HOMEPAGE */
+
+.hero {
+background:radial-gradient(ellipse at 75% 40%,#1d3656,transparent 50%),var(--navy);
+color:white;
+min-height:650px;
+display:flex;
+align-items:center;
+padding:75px 0;
+}
+
+.hero-grid {
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:60px;
+align-items:center;
+}
+
+.hero-tag {
+color:var(--lightgold);
+letter-spacing:4px;
+font-size:.8rem;
+margin-bottom:25px;
+}
+
+.hero h1 {
+font-family:'Playfair Display',serif;
+font-size:clamp(2.5rem,5vw,4.8rem);
+line-height:1.12;
+margin-bottom:20px;
+}
+
+.hero h1 span {color:var(--lightgold)}
+
+.hero-role {
+color:var(--lightgold);
+font-size:1.15rem;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.hero-description {
+color:#bdc8d7;
+max-width:550px;
+margin-bottom:30px;
+}
+
+.hero-buttons {
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.portrait-frame {
+max-width:370px;
+width:100%;
+margin:auto;
+padding:12px;
+border:1px solid var(--gold);
+border-radius:180px 180px 12px 12px;
+}
 
 .portrait {
-  height: 440px;
-  max-width: 370px;
-  width: 100%;
-  margin: auto;
-  border: 1px solid var(--gold);
-  padding: 12px;
+width:100%;
+height:450px;
+object-fit:cover;
+border-radius:170px 170px 8px 8px;
 }
 
-.portrait-inner {
-  height: 100%;
-  background: linear-gradient(145deg,#304b6b,#101d30);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: var(--gold);
-  text-align: center;
+.portrait-placeholder {
+height:450px;
+background:#203957;
+border-radius:170px 170px 8px 8px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:var(--lightgold);
 }
 
-.initials {
-  font-size: 90px;
-  font-weight: 800;
+.portrait-placeholder strong {
+font-family:'Playfair Display',serif;
+font-size:5rem;
 }
 
-.portrait-inner small {
-  color: #d5dce6;
-  letter-spacing: 2px;
+.portrait-placeholder span {
+font-size:.7rem;
+letter-spacing:3px;
 }
 
-/* GENERAL SECTIONS */
-
-section {
-  padding: 90px 8%;
+@media(max-width:850px) {
+.hero-grid {
+grid-template-columns:1fr;
+text-align:center;
+}
+.hero-description {
+margin-left:auto;
+margin-right:auto;
+}
+.hero-buttons {justify-content:center}
 }
 
-.section-label {
-  color: #ad8744;
-  font-size: 12px;
-  letter-spacing: 3px;
-  font-weight: 700;
+@media(max-width:650px) {
+.menu-toggle {display:block}
+.nav-links {
+display:none;
+position:absolute;
+top:75px;
+left:0;
+width:100%;
+background:var(--navy);
+padding:25px;
+flex-direction:column;
+}
+.nav-links.active {display:flex}
+.hero {padding:60px 0}
+.section {padding:65px 0}
+}
+  
+/* INTEREST AND PROJECT CARDS */
+
+.interest-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+margin-top:40px;
 }
 
-h2 {
-  font-size: clamp(30px,4vw,44px);
-  margin: 12px 0 25px;
-  line-height: 1.2;
+.interest-card {
+padding:30px;
+background:#112541;
+border:1px solid rgba(201,164,92,.25);
+transition:.3s;
 }
 
-/* ABOUT */
-
-.about {
-  background: var(--light);
+.interest-card:hover {
+transform:translateY(-7px);
+border-color:#c9a45c;
 }
 
-.about-content {
-  max-width: 850px;
-  color: #596575;
-  font-size: 16px;
+.interest-card h3 {
+font-family:'Playfair Display',serif;
+color:#e6cb91;
+font-size:1.25rem;
+margin-bottom:15px;
 }
 
-/* INTEREST CARDS */
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 22px;
-  margin-top: 35px;
+.interest-card p {
+color:#b8c3d2;
+font-size:.92rem;
 }
 
-.card {
-  padding: 30px;
-  background: white;
-  border: 1px solid #e7e2d7;
-  transition: 0.3s;
+.project-grid {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
+margin-top:35px;
 }
 
-.card:hover {
-  transform: translateY(-6px);
-  border-color: var(--gold);
-  box-shadow: 0 10px 30px rgba(11,25,48,0.08);
+.project-card {
+padding:35px;
+background:white;
+border:1px solid #e3ded2;
+transition:.3s;
 }
 
-.card .number {
-  color: #b58f4c;
-  font-size: 30px;
-  font-weight: 800;
+.project-card:hover {
+border-color:#c9a45c;
+transform:translateY(-5px);
 }
 
-.card h3 {
-  margin: 12px 0;
-  color: var(--navy);
+.project-card h3 {
+font-family:'Playfair Display',serif;
+font-size:1.4rem;
+margin-bottom:12px;
 }
 
-.card p {
-  font-size: 14px;
-  color: #687383;
+.project-card p {
+color:#69768a;
 }
 
-/* VISION */
-
-.vision {
-  background: var(--navy);
-  color: white;
+@media(max-width:850px) {
+.interest-grid {
+grid-template-columns:repeat(2,1fr);
+}
 }
 
-.vision p {
-  color: var(--muted);
-  max-width: 750px;
-  font-size: 16px;
+@media(max-width:600px) {
+.interest-grid,.project-grid {
+grid-template-columns:1fr;
+}
 }
 
 /* CONTACT */
 
-.contact {
-  background: var(--light);
-}
-
 .contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 55px;
-  align-items: start;
+display:grid;
+grid-template-columns:1fr 1.3fr;
+gap:50px;
+margin-top:35px;
 }
 
-form {
-  display: grid;
-  gap: 16px;
+.contact-link {
+display:block;
+color:#e6cb91;
+margin:12px 0;
+overflow-wrap:anywhere;
 }
 
-input, textarea {
-  width: 100%;
-  padding: 15px;
-  border: 1px solid #d8d8d8;
-  background: white;
-  font-family: inherit;
-  font-size: 15px;
-  outline: none;
+.contact-form {
+background:#112541;
+padding:30px;
+border:1px solid rgba(201,164,92,.3);
 }
 
-input:focus, textarea:focus {
-  border-color: var(--gold);
+.contact-form label {
+display:block;
+margin:15px 0 7px;
 }
 
-textarea {
-  min-height: 140px;
-  resize: vertical;
+.contact-form input,
+.contact-form textarea {
+width:100%;
+padding:13px;
+background:#0a172b;
+color:white;
+border:1px solid #34455e;
+font:inherit;
+margin-bottom:10px;
 }
 
-form button {
-  background: var(--gold);
-  color: var(--navy);
-  border: none;
-  padding: 15px;
-  font-weight: 800;
-  cursor: pointer;
+.contact-form textarea {
+height:130px;
+resize:vertical;
+}
+
+.contact-form button {
+margin-top:15px;
+cursor:pointer;
+}
+
+.form-note {
+color:#aab5c5;
+font-size:.8rem;
+margin-top:12px;
 }
 
 /* FOOTER */
 
 footer {
-  background: #071326;
-  color: #c5ccd5;
-  text-align: center;
-  padding: 35px 15px;
+background:#071222;
+color:#9ba8ba;
+padding:30px 0;
 }
 
-footer span {
-  color: var(--gold);
+.footer-content {
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:20px;
 }
 
-/* WHATSAPP BUTTON */
-
-.whatsapp {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-  z-index: 90;
-  width: 58px;
-  height: 58px;
-  background: #25d366;
-  color: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 27px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-  transition: 0.3s;
+.footer-logo {
+font-family:'Playfair Display',serif;
+color:#e6cb91;
+font-size:1.5rem;
 }
 
-.whatsapp:hover {
-  transform: scale(1.1);
+.footer-links {
+display:flex;
+flex-wrap:wrap;
+gap:18px;
+font-size:.85rem;
 }
 
-/* MOBILE */
-
-@media(max-width: 750px) {
-
-  header {
-    padding: 16px 5%;
-  }
-
-  .logo {
-    font-size: 21px;
-  }
-
-  .menu {
-    display: block;
-  }
-
-  nav {
-    display: none;
-    position: absolute;
-    top: 65px;
-    left: 0;
-    width: 100%;
-    background: var(--navy);
-    padding: 25px;
-    flex-direction: column;
-    gap: 22px;
-  }
-
-  nav.open {
-    display: flex;
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 65px 7%;
-    gap: 40px;
-  }
-
-  .portrait {
-    height: 350px;
-  }
-
-  section {
-    padding: 65px 7%;
-  }
-
-  .cards,
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
+.footer-links a:hover {
+color:#e6cb91;
 }
+
+@media(max-width:700px) {
+.contact-grid {
+grid-template-columns:1fr;
+}
+
+.footer-content {
+justify-content:center;
+text-align:center;
+}
+}
+
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
 <header>
+<nav class="navbar container">
+<a href="#home" class="logo">HARVAELON.</a>
 
-  <a href="#home" class="logo">HARVAELON</a>
+<button class="menu-toggle" id="menuToggle">☰</button>
 
-  <button class="menu"
-  onclick="toggleMenu()"
-  aria-label="Toggle navigation">
-    ☰
-  </button>
-
-  <nav id="nav">
-    <a href="#home">Home</a>
-    <a href="#about">About Me</a>
-    <a href="#interests">Interests</a>
-    <a href="#vision">My Vision</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Me</a></li>
+<li><a href="#interests">Interests</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#vision">My Vision</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
 </header>
 
 <main>
 
-<!-- HOME -->
-
 <section class="hero" id="home">
+<div class="container hero-grid">
 
-  <div>
+<div>
+<p class="hero-tag">WELCOME TO MY PERSONAL SPACE</p>
 
-    <div class="eyebrow">
-      WELCOME TO HARVAELON
-    </div>
+<h1>BANYAGA<br><span>ABDUL-HAKIM</span></h1>
 
-    <h1>
-      Exploring the Mind.<br>
-      <span>Shaping the Future.</span>
-    </h1>
+<p class="hero-role">
+Aspiring Computational Neuroscientist
+</p>
 
-    <p>
-      I am Banyaga Abdul-Hakim, an aspiring
-      computational neuroscientist with a passion
-      for understanding the human mind, technology,
-      programming and entrepreneurship.
-    </p>
+<p class="hero-description">
+Curious about the human mind, fascinated by technology
+and driven by the possibilities of innovation.
+Welcome to HARVAELON, a reflection of my interests,
+ideas and ambitions.
+</p>
 
-    <div class="actions">
+<div class="hero-buttons">
+<a href="#about" class="btn btn-gold">Discover My Story →</a>
+<a href="#contact" class="btn btn-outline">Get In Touch</a>
+</div>
+</div>
 
-      <a href="#about" class="btn gold">
-        DISCOVER MY STORY
-      </a>
+<div class="portrait-frame">
+<img src="portrait.jpg"
+alt="Banyaga Abdul-Hakim"
+class="portrait"
+id="mainPortrait"
+onerror="this.style.display='none';document.getElementById('portraitFallback').style.display='flex';">
 
-      <a href="#contact" class="btn">
-        GET IN TOUCH
-      </a>
+<div class="portrait-placeholder"
+id="portraitFallback" style="display:none">
+<strong>BAH</strong>
+<span>YOUR PORTRAIT</span>
+</div>
+</div>
 
-    </div>
-
-  </div>
-
-  <div class="portrait">
-
-    <div class="portrait-inner">
-
-      <div class="initials">BAH</div>
-
-      <small>BANYAGA ABDUL-HAKIM</small>
-
-      <small style="margin-top:10px">
-        PROFESSIONAL PHOTO PLACEHOLDER
-      </small>
-
-    </div>
-
-  </div>
-
+</div>
 </section>
+</main>
 
 <!-- ABOUT ME -->
 
-<section class="about" id="about">
+<section class="section" id="about">
+<div class="container">
 
-  <div class="section-label">
-    GET TO KNOW ME
-  </div>
+<p class="label">A LITTLE ABOUT ME</p>
 
-  <h2>
-    A Curious Mind. An Ambitious Vision.
-  </h2>
+<h2 class="heading">
+A Mind Driven By <span class="gold">Curiosity.</span>
+</h2>
 
-  <div class="about-content">
+<p>
+My name is Banyaga Abdul-Hakim, an aspiring computational
+neuroscientist with a growing interest in understanding
+the relationship between the human brain, the mind and technology.
+</p>
 
-    <p>
-      My name is Banyaga Abdul-Hakim, the person
-      behind HARVAELON. I am an aspiring computational
-      neuroscientist driven by curiosity, creativity
-      and a passion for understanding the world.
-    </p>
+<br>
 
-    <br>
+<p>
+I enjoy coding and programming, exploring psychology,
+watching series and discovering ideas that challenge
+the way I understand the world.
+</p>
 
-    <p>
-      I have a particular interest in computational
-      neuroscience and psychology. I enjoy exploring
-      how the human brain works, how people think
-      and behave, and how computational approaches
-      can help us understand complex questions.
-    </p>
+<br>
 
-    <br>
+<p>
+I am also interested in entrepreneurship and aspire
+to build a company of my own in the future. I believe
+curiosity, creativity and continuous learning can
+open doors to meaningful innovation.
+</p>
 
-    <p>
-      Beyond neuroscience, I enjoy coding and
-      programming, discovering new technologies
-      and watching series. I find inspiration in
-      learning new things and exploring different
-      perspectives.
-    </p>
+<br>
 
-    <br>
+<p>
+HARVAELON represents the beginning of that journey:
+a space for my identity, interests, ideas and future ambitions.
+</p>
 
-    <p>
-      My long-term ambition is to establish my own
-      company, develop meaningful ideas and create
-      something valuable through innovation.
-    </p>
-
-  </div>
-
+</div>
 </section>
+
 
 <!-- INTERESTS -->
 
-<section id="interests">
+<section class="section" id="interests"
+style="background:#0a172b;color:white;">
 
-  <div class="section-label">
-    WHAT DRIVES MY CURIOSITY
-  </div>
+<div class="container">
 
-  <h2>My Interests & Passions</h2>
+<p class="label">WHAT FASCINATES ME</p>
 
-  <div class="cards">
+<h2 class="heading">
+Interests & <span class="gold">Exploration.</span>
+</h2>
 
-    <article class="card">
+<div class="interest-grid">
 
-      <div class="number">01</div>
+<div class="interest-card">
+<h3>🧠 Computational Neuroscience</h3>
+<p>
+Exploring how computational methods can help us
+understand the brain and nervous system.
+</p>
+</div>
 
-      <h3>Computational Neuroscience</h3>
+<div class="interest-card">
+<h3>🔬 Psychology</h3>
+<p>
+Understanding human behaviour, cognition,
+emotions and the complexity of the mind.
+</p>
+</div>
 
-      <p>
-        Exploring the intersection of neuroscience,
-        computation and the science of the human mind.
-      </p>
+<div class="interest-card">
+<h3>💻 Coding & Programming</h3>
+<p>
+Learning to create, experiment and solve problems
+through technology and software development.
+</p>
+</div>
 
-    </article>
+<div class="interest-card">
+<h3>🚀 Entrepreneurship</h3>
+<p>
+Exploring ideas, innovation and the ambition
+to build a meaningful company.
+</p>
+</div>
 
-    <article class="card">
+<div class="interest-card">
+<h3>📚 Continuous Learning</h3>
+<p>
+Discovering new knowledge and developing
+new perspectives.
+</p>
+</div>
 
-      <div class="number">02</div>
+<div class="interest-card">
+<h3>🎬 Entertainment & Series</h3>
+<p>
+Enjoying stories and creative experiences
+that spark imagination.
+</p>
+</div>
 
-      <h3>Coding & Programming</h3>
-
-      <p>
-        Learning through code, developing technical
-        skills and exploring creative solutions
-        to problems.
-      </p>
-
-    </article>
-
-    <article class="card">
-
-      <div class="number">03</div>
-
-      <h3>Psychology</h3>
-
-      <p>
-        Understanding human thought, behaviour,
-        personality and the fascinating workings
-        of the mind.
-      </p>
-
-    </article>
-
-  </div>
-
-  <div class="cards">
-
-    <article class="card">
-
-      <div class="number">04</div>
-
-      <h3>Entrepreneurship</h3>
-
-      <p>
-        Exploring ideas, opportunities and the
-        journey towards building a company.
-      </p>
-
-    </article>
-
-    <article class="card">
-
-      <div class="number">05</div>
-
-      <h3>Films & Series</h3>
-
-      <p>
-        Enjoying stories, creative worlds and
-        different perspectives through television
-        and film.
-      </p>
-
-    </article>
-
-    <article class="card">
-
-      <div class="number">06</div>
-
-      <h3>Continuous Learning</h3>
-
-      <p>
-        Discovering new subjects, developing skills
-        and remaining curious about the world.
-      </p>
-
-    </article>
-
-  </div>
-
+</div>
+</div>
 </section>
+
+
+<!-- PROJECTS -->
+
+<section class="section" id="projects">
+<div class="container">
+
+<p class="label">MY WORK AND AMBITIONS</p>
+
+<h2 class="heading">
+Projects & <span class="gold">Ideas.</span>
+</h2>
+
+<div class="project-grid">
+
+<div class="project-card">
+<h3>HARVAELON</h3>
+<p>
+My personal brand and digital identity,
+created to document my interests, ideas and journey.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Programming Journey</h3>
+<p>
+An ongoing journey of learning programming,
+software development and digital creation.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Neuroscience Exploration</h3>
+<p>
+A growing interest in the computational
+study of the brain and human behaviour.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Future Company</h3>
+<p>
+An entrepreneurial ambition to develop
+a company and explore meaningful ideas.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
 
 <!-- VISION -->
 
-<section class="vision" id="vision">
+<section class="section" id="vision"
+style="background:#eeeae0;text-align:center;">
 
-  <div class="section-label">
-    LOOKING AHEAD
-  </div>
+<div class="container">
 
-  <h2>My Vision for the Future</h2>
+<p class="label">LOOKING AHEAD</p>
 
-  <p>
-    I believe curiosity is the beginning of innovation.
-    My ambition is to continue learning, explore the
-    relationship between technology and the human mind,
-    develop meaningful ideas and eventually establish
-    a company that creates value.
+<h2 class="heading">
+The Vision Behind <span class="gold">HARVAELON.</span>
+</h2>
 
-    <br><br>
+<p style="font-family:'Playfair Display',serif;
+font-size:2rem;color:#a17a37;margin:30px 0;">
+"The future belongs to those who remain curious,
+courageous and determined enough to create."
+</p>
 
-    HARVAELON represents my personal journey,
-    interests, ambitions and the possibilities
-    I hope to explore along the way.
-  </p>
+<p>
+I aspire to grow in computational neuroscience,
+deepen my understanding of psychology and technology,
+and eventually establish a company of my own.
+</p>
 
+<br>
+
+<p>
+This is the story of someone who is learning,
+exploring and building towards something meaningful.
+</p>
+
+</div>
 </section>
+  
+<!-- CONTACT SECTION -->
 
-<!-- CONTACT -->
+<section class="section" id="contact"
+style="background:#0a172b;color:white;">
 
-<section class="contact" id="contact">
+<div class="container">
 
-  <div class="contact-grid">
+<p class="label">LET'S CONNECT</p>
 
-    <div>
+<h2 class="heading">
+Start a <span class="gold">Conversation.</span>
+</h2>
 
-      <div class="section-label">
-        LET'S CONNECT
-      </div>
+<p style="color:#b8c3d2;margin-bottom:35px;">
+Interested in connecting, discussing neuroscience,
+technology, psychology or business ideas?
+I'd be happy to hear from you.
+</p>
 
-      <h2>Have an Idea? Let's Talk.</h2>
+<div class="contact-grid">
 
-      <p>
-        I am open to conversations, new connections,
-        learning opportunities and meaningful
-        collaborations.
-      </p>
+<div>
+<h3>Get in touch</h3>
 
-      <br>
+<p style="margin-top:20px;color:#b8c3d2;">
+Email:
+</p>
 
-      <a class="btn gold"
-      href="https://wa.me/"
-      id="whatsappLink"
-      target="_blank"
-      rel="noopener noreferrer">
-        CHAT ON WHATSAPP
-      </a>
+<a class="contact-link"
+href="mailto:harvarlonavalon@gmail.com">
+harvarlonavalon@gmail.com
+</a>
 
-    </div>
+<p style="margin-top:20px;color:#b8c3d2;">
+GitHub:
+</p>
 
-    <form id="contactForm">
+<a class="contact-link"
+href="https://github.com/hakim-2007"
+target="_blank" rel="noopener noreferrer">
+github.com/hakim-2007
+</a>
 
-      <input
-      type="text"
-      id="name"
-      placeholder="Your name"
-      required>
+</div>
 
-      <input
-      type="email"
-      id="email"
-      placeholder="Your email"
-      required>
+<form id="contactForm" class="contact-form">
 
-      <input
-      type="text"
-      id="subject"
-      placeholder="Subject">
+<label>Your name</label>
+<input type="text" id="visitorName" required
+placeholder="Your name">
 
-      <textarea
-      id="message"
-      placeholder="Write your message..."
-      required></textarea>
+<label>Your email</label>
+<input type="email" id="visitorEmail" required
+placeholder="Your email">
 
-      <button type="submit">
-        SEND MESSAGE
-      </button>
+<label>Subject</label>
+<input type="text" id="visitorSubject" required
+placeholder="Subject">
 
-    </form>
+<label>Message</label>
+<textarea id="visitorMessage" required
+placeholder="Write your message"></textarea>
 
-  </div>
+<button type="submit" class="btn btn-gold">
+Send Message →
+</button>
 
+<p class="form-note">
+Your email application will open with your message prepared.
+</p>
+
+</form>
+
+</div>
+</div>
 </section>
-
-</main>
 
 <!-- FOOTER -->
 
 <footer>
+<div class="container footer-content">
 
-  <p>
-    © <span id="year"></span>
-    HARVAELON. All rights reserved.
-  </p>
-
-  <p>
-    BANYAGA ABDUL-HAKIM
-  </p>
-
-  <p>
-    Curiosity. Innovation. Possibility.
-  </p>
-
-</footer>
-
-<!-- FLOATING WHATSAPP -->
-
-<a
-href="https://wa.me/"
-class="whatsapp"
-id="floatingWhatsapp"
-target="_blank"
-rel="noopener noreferrer"
-aria-label="Chat on WhatsApp">
-  ☎
+<a href="#home" class="footer-logo">
+HARVAELON.
 </a>
 
-<script>
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#interests">Interests</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+<a href="https://github.com/hakim-2007"
+target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
 
-/* CONFIGURATION */
+<p>
+© <span id="year"></span> HARVAELON.
+Banyaga Abdul-Hakim.
+</p>
 
-const CONFIG = {
-  whatsappNumber: "",
-  emailAddress: ""
-};
+</div>
+</footer>
 
-/* NAVIGATION */
+// MOBILE NAVIGATION
 
-function toggleMenu() {
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
 
-  document
-  .getElementById("nav")
-  .classList.toggle("open");
-
-}
-
-document.querySelectorAll("nav a").forEach(link => {
-
-  link.addEventListener("click", () => {
-
-    document
-    .getElementById("nav")
-    .classList.remove("open");
-
-  });
-
+menuToggle.addEventListener('click', () => {
+  const opened = navLinks.classList.toggle('active');
+  menuToggle.setAttribute('aria-expanded', opened);
+  menuToggle.textContent = opened ? '✕' : '☰';
 });
 
-/* WHATSAPP */
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.textContent = '☰';
+  });
+});
 
-function setupWhatsApp() {
+// AUTOMATIC COPYRIGHT YEAR
 
-  if (!CONFIG.whatsappNumber) return;
+document.getElementById('year').textContent =
+  new Date().getFullYear();
 
-  const link =
-  "https://wa.me/" + CONFIG.whatsappNumber;
+// CONTACT FORM
 
-  document.getElementById("whatsappLink").href = link;
-
-  document.getElementById("floatingWhatsapp").href = link;
-
-}
-
-setupWhatsApp();
-
-/* CONTACT FORM */
-
-document
-.getElementById("contactForm")
-.addEventListener("submit", function(event) {
-
+document.getElementById('contactForm').addEventListener('submit', function(event) {
   event.preventDefault();
 
-  if (!CONFIG.emailAddress) {
+  const name = document.getElementById('visitorName').value;
+  const email = document.getElementById('visitorEmail').value;
+  const subject = document.getElementById('visitorSubject').value;
+  const message = document.getElementById('visitorMessage').value;
 
-    alert("Contact email has not been configured yet.");
+  const body =
+    'Name: ' + name + '\n' +
+    'Email: ' + email + '\n\n' +
+    'Message:\n' + message;
 
-    return;
+  const url = 'mailto:harvarlonavalon@gmail.com' +
+    '?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(body);
 
-  }
-
-  const name =
-  document.getElementById("name").value;
-
-  const email =
-  document.getElementById("email").value;
-
-  const subject =
-  document.getElementById("subject").value;
-
-  const message =
-  document.getElementById("message").value;
-
-  const body = encodeURIComponent(
-    "Name: " + name +
-    "\nEmail: " + email +
-    "\n\nMessage:\n" + message
-  );
-
-  const mailto =
-  "mailto:" + CONFIG.emailAddress +
-  "?subject=" + encodeURIComponent(subject) +
-  "&body=" + body;
-
-  window.location.href = mailto;
-
+  window.location.href = url;
 });
-
-/* COPYRIGHT YEAR */
-
-document.getElementById("year").textContent =
-new Date().getFullYear();
-
-</script>
-
 </body>
 </html>
